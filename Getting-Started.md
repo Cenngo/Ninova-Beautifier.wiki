@@ -1,5 +1,5 @@
 # How to Access the Options
-There are more than 1 route you can take
+There are more than 1 routes you can take
 1. Clicking the extensions icon on the top right of the browser and selecting **_options_**
 2. Right clicking anywhere on Ninova
 3. Navigating to `chrome://extensions` then clicking **_details_** , scrolling down until you see **_extension options_**
