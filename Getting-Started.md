@@ -1,4 +1,6 @@
 # How to Access the Options
+![Screenshot 2021-03-10 163753](https://user-images.githubusercontent.com/57065323/110637962-09ea0380-81bf-11eb-812f-8c7236a8b91a.png)
+
 There are more than 1 routes you can take
 1. Clicking the extensions icon on the top right of the browser and selecting **_options_**
 2. Right clicking anywhere on Ninova
