@@ -1,1 +1,5 @@
-Version 1.3.6
+Version 1.4.0
+- Added Toggleable Logo
+- Added Option to Show Class Names
+- Added Option to Change Class Tree Color
+- Added Option to Unlock 'Right-Clicking' on Saved Zoom Recording Page
