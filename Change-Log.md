@@ -1,6 +1,7 @@
 ## Version 1.4.2
 - Background images now can be added from the local storage
 
+---
 ## Version 1.4.1
 - Overhaul of the settings page design
 
