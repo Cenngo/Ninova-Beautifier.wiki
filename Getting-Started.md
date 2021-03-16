@@ -11,3 +11,4 @@ There are more than 1 routes you can take
 
 # How to Change the Background
 You can paste any image url that looks like `https://i.redd.it/i3wcpwczqjb61.jpg` or `https://wallpapercave.com/wp/wp4775227.jpg` , into the **_Background Image_** field. Any image url that ends with `.png`, `.jpg` ... should be fine.
+![Artboard 1](https://user-images.githubusercontent.com/57065323/111381911-66658b00-86b7-11eb-8c3d-fb57dba049de.png)
