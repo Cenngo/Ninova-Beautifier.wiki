@@ -10,5 +10,6 @@ There are more than 1 routes you can take
 
 # How to Change the Background
 There are two ways that you can set a background image, you can either select an image from your pc or paste an image url. 
-You can paste any image url that looks like `https://i.redd.it/i3wcpwczqjb61.jpg` or `https://wallpapercave.com/wp/wp4775227.jpg` , into the **_Background Image_** field. Any image url that ends with `.png`, `.jpg` ... should be fine. 
+You can paste any image url that looks like `https://i.redd.it/i3wcpwczqjb61.jpg` or `https://wallpapercave.com/wp/wp4775227.jpg` , into the **_Background Image_** field. Any image url that ends with `.png`, `.jpg` ... should be fine.
+Both fields should not be used at the same time, the extensions save the image for the last changed field. 
 ![Artboard 1](https://user-images.githubusercontent.com/57065323/111381911-66658b00-86b7-11eb-8c3d-fb57dba049de.png)
