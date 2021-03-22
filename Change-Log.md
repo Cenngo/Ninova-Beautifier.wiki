@@ -1,3 +1,7 @@
+## Version 1.4.4
+- Bug fix for zoom web page content script
+
+---
 ## Version 1.4.3
 - File size limit for the background image is now increased from 5mb to unlimited.
 
